@@ -1,0 +1,10 @@
+PROJECT STRAWBERRY — PRIVATE BIRTHDAY SCRAPBOOK
+
+1. Extract the ZIP completely. Keep index.html and the media directory together.
+2. On a computer, open index.html in Chrome, Edge or Safari. All photos, films and interactions work locally without a server. Music links need internet.
+3. Share the ZIP directly with Aadya through a private, restricted file transfer, not a public link. She can extract it on a computer and open index.html. Mobile file previews may not execute all website features; a private authenticated HTTPS host is needed for a reliable phone browser experience.
+4. If you host it, require authentication for ALL files including the media folder. A secret URL or a password prompt in HTML is not real access protection. Do not use unrestricted public static hosting for these personal files.
+5. The two private chat screenshots are excluded. The books contain summaries of the personal literary works; you can insert the original texts locally with her permission by editing the books array in index.html. Videos are silent H.264 MP4s; this avoids carrying commercial music tracks and makes them smaller. Music links are searches in Apple Music, not embedded recordings.
+6. The October 30 relationship date is based on the user's earlier correction and assumption. Confirm before sharing. The final letter and titles are adapted from the supplied notes.
+
+No external tracking, analytics or automatic playback. No deployment has been performed. Browser behavior on her specific device has not been tested.
